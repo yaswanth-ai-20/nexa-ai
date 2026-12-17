@@ -1,0 +1,6 @@
+{
+  "name": "NEXA AI",
+  "description": "Futuristic holographic 3D AI assistant frontend workspace with multilingual and RTL support.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
